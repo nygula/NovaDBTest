@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Demo.Data/Demo.Data.csproj" />
+  <Project Path="NovaDBTest/NovaDBTest.csproj" />
+  <Project Path="NovaDBTestClient/NovaDBTestClient.csproj" />
+</Solution>
